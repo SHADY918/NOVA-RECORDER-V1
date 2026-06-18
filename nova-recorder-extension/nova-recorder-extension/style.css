@@ -1,0 +1,124 @@
+body{
+background:#0a0014;
+color:white;
+font-family:Arial;
+width:360px;
+margin:0;
+padding:20px;
+text-align:center;
+overflow:hidden;
+position:relative;
+}
+
+/* ================= N ANIMÉ ================= */
+.bigN{
+position:absolute;
+top:50%;
+left:50%;
+font-size:220px;
+font-weight:bold;
+color:rgba(180,0,255,0.12);
+text-shadow:0 0 25px rgba(180,0,255,0.4);
+user-select:none;
+z-index:0;
+
+animation: floatN 6s ease-in-out infinite;
+}
+
+@keyframes floatN{
+0%{transform:translate(-50%,-50%) scale(1) rotate(0deg);}
+50%{transform:translate(-50%,-52%) scale(1.05) rotate(2deg);}
+100%{transform:translate(-50%,-50%) scale(1) rotate(0deg);}
+}
+
+/* ================= VUES ================= */
+#homeView,#libraryView{
+position:relative;
+z-index:2;
+}
+
+/* ================= TITRES ================= */
+h1,h2{
+color:#c77dff;
+}
+
+/* ================= TIMER ================= */
+#timer{
+font-size:32px;
+margin:15px 0;
+color:#ff6bff;
+font-weight:bold;
+}
+
+/* ================= BOUTONS ================= */
+button{
+width:100%;
+margin-top:10px;
+padding:10px;
+border:none;
+border-radius:10px;
+background:linear-gradient(135deg,#7b2cff,#a855f7);
+color:white;
+cursor:pointer;
+font-size:14px;
+transition:0.2s ease;
+}
+
+button:hover{
+transform:scale(1.03);
+background:linear-gradient(135deg,#9c4dff,#c084fc);
+}
+
+/* ================= DISCORD ================= */
+#discord{
+background:linear-gradient(135deg,#5865F2,#4752C4);
+}
+
+#discord:hover{
+background:linear-gradient(135deg,#6a75ff,#5865F2);
+}
+
+/* ================= VIDEO ================= */
+video{
+width:100%;
+border-radius:10px;
+margin-top:10px;
+box-shadow:0 0 15px rgba(123,44,255,0.3);
+}
+
+/* ================= CARD ================= */
+.card{
+background:rgba(26,16,39,0.9);
+padding:10px;
+margin-top:12px;
+border-radius:12px;
+border:1px solid rgba(123,44,255,0.2);
+}
+
+/* ================= DELETE ================= */
+.delete{
+margin-top:8px;
+background:#ff4d6d;
+}
+
+.delete:hover{
+background:#ff6b81;
+}
+
+/* ================= GLOW BACKGROUND ================= */
+body::before{
+content:"";
+position:absolute;
+width:200%;
+height:200%;
+background:radial-gradient(circle,rgba(123,44,255,0.15),transparent 60%);
+top:-50%;
+left:-50%;
+animation:glowMove 10s linear infinite;
+z-index:0;
+}
+
+@keyframes glowMove{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
